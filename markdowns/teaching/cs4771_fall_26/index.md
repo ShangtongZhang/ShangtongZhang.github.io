@@ -97,8 +97,7 @@ Homework 6 (Approximate Methods)
 * 6.2 Reproduce Figure 9.2 (linear function approximation)
 
 Homework 7 (Policy Gradient)
-* 7.1 Reproduce Example 13.1 (stochastic policy)
-* 7.2 Reproduce Figure 13.2 (REINFORCE)
+* 7.1 Reproduce Figure 13.2 (REINFORCE)
 
 Bonus
 * Fill the course evaluation at the end of the semester (5 pt)
