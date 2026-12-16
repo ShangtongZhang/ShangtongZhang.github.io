@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-14T13:02:13.833Z",
+  "generatedAt": "2026-12-16T21:33:21.310Z",
   "timeZone": "America/New_York",
   "settings": {
     "weekdays": [
@@ -213,19 +213,19 @@
             },
             {
               "time": "15:00",
-              "state": "movable"
+              "state": "busy"
             },
             {
               "time": "15:30",
-              "state": "movable"
+              "state": "busy"
             },
             {
               "time": "16:00",
-              "state": "movable"
+              "state": "preferred"
             },
             {
               "time": "16:30",
-              "state": "movable"
+              "state": "preferred"
             }
           ]
         },
@@ -235,11 +235,11 @@
           "slots": [
             {
               "time": "09:00",
-              "state": "available"
+              "state": "busy"
             },
             {
               "time": "09:30",
-              "state": "available"
+              "state": "busy"
             },
             {
               "time": "10:00",
@@ -305,11 +305,11 @@
           "slots": [
             {
               "time": "09:00",
-              "state": "available"
+              "state": "busy"
             },
             {
               "time": "09:30",
-              "state": "available"
+              "state": "busy"
             },
             {
               "time": "10:00",
@@ -317,11 +317,11 @@
             },
             {
               "time": "10:30",
-              "state": "available"
+              "state": "busy"
             },
             {
               "time": "11:00",
-              "state": "available"
+              "state": "busy"
             },
             {
               "time": "11:30",
@@ -491,7 +491,7 @@
             },
             {
               "time": "14:00",
-              "state": "preferred"
+              "state": "busy"
             },
             {
               "time": "14:30",
@@ -499,7 +499,7 @@
             },
             {
               "time": "15:00",
-              "state": "busy"
+              "state": "preferred"
             },
             {
               "time": "15:30",
@@ -569,19 +569,19 @@
             },
             {
               "time": "15:00",
-              "state": "movable"
+              "state": "available"
             },
             {
               "time": "15:30",
-              "state": "movable"
+              "state": "available"
             },
             {
               "time": "16:00",
-              "state": "movable"
+              "state": "preferred"
             },
             {
               "time": "16:30",
-              "state": "movable"
+              "state": "preferred"
             }
           ]
         },
@@ -925,19 +925,19 @@
             },
             {
               "time": "15:00",
-              "state": "movable"
+              "state": "available"
             },
             {
               "time": "15:30",
-              "state": "movable"
+              "state": "available"
             },
             {
               "time": "16:00",
-              "state": "movable"
+              "state": "preferred"
             },
             {
               "time": "16:30",
-              "state": "movable"
+              "state": "preferred"
             }
           ]
         },
@@ -1215,11 +1215,11 @@
             },
             {
               "time": "15:30",
-              "state": "preferred"
+              "state": "busy"
             },
             {
               "time": "16:00",
-              "state": "preferred"
+              "state": "busy"
             },
             {
               "time": "16:30",
@@ -1281,19 +1281,19 @@
             },
             {
               "time": "15:00",
-              "state": "movable"
+              "state": "available"
             },
             {
               "time": "15:30",
-              "state": "movable"
+              "state": "available"
             },
             {
               "time": "16:00",
-              "state": "movable"
+              "state": "preferred"
             },
             {
               "time": "16:30",
-              "state": "movable"
+              "state": "preferred"
             }
           ]
         },
@@ -1571,11 +1571,11 @@
             },
             {
               "time": "15:30",
-              "state": "preferred"
+              "state": "busy"
             },
             {
               "time": "16:00",
-              "state": "preferred"
+              "state": "busy"
             },
             {
               "time": "16:30",
@@ -1637,19 +1637,19 @@
             },
             {
               "time": "15:00",
-              "state": "movable"
+              "state": "available"
             },
             {
               "time": "15:30",
-              "state": "movable"
+              "state": "available"
             },
             {
               "time": "16:00",
-              "state": "movable"
+              "state": "preferred"
             },
             {
               "time": "16:30",
-              "state": "movable"
+              "state": "preferred"
             }
           ]
         },
@@ -1927,11 +1927,11 @@
             },
             {
               "time": "15:30",
-              "state": "preferred"
+              "state": "busy"
             },
             {
               "time": "16:00",
-              "state": "preferred"
+              "state": "busy"
             },
             {
               "time": "16:30",
@@ -1993,19 +1993,19 @@
             },
             {
               "time": "15:00",
-              "state": "movable"
+              "state": "available"
             },
             {
               "time": "15:30",
-              "state": "movable"
+              "state": "busy"
             },
             {
               "time": "16:00",
-              "state": "movable"
+              "state": "busy"
             },
             {
               "time": "16:30",
-              "state": "movable"
+              "state": "busy"
             }
           ]
         },
@@ -2213,15 +2213,15 @@
             },
             {
               "time": "15:30",
-              "state": "preferred"
+              "state": "busy"
             },
             {
               "time": "16:00",
-              "state": "preferred"
+              "state": "busy"
             },
             {
               "time": "16:30",
-              "state": "preferred"
+              "state": "busy"
             }
           ]
         },
@@ -2283,11 +2283,11 @@
             },
             {
               "time": "15:30",
-              "state": "preferred"
+              "state": "busy"
             },
             {
               "time": "16:00",
-              "state": "preferred"
+              "state": "busy"
             },
             {
               "time": "16:30",
@@ -2349,19 +2349,19 @@
             },
             {
               "time": "15:00",
-              "state": "movable"
+              "state": "available"
             },
             {
               "time": "15:30",
-              "state": "movable"
+              "state": "busy"
             },
             {
               "time": "16:00",
-              "state": "movable"
+              "state": "busy"
             },
             {
               "time": "16:30",
-              "state": "movable"
+              "state": "busy"
             }
           ]
         },
@@ -2569,15 +2569,15 @@
             },
             {
               "time": "15:30",
-              "state": "preferred"
+              "state": "busy"
             },
             {
               "time": "16:00",
-              "state": "preferred"
+              "state": "busy"
             },
             {
               "time": "16:30",
-              "state": "preferred"
+              "state": "busy"
             }
           ]
         },
@@ -2639,11 +2639,11 @@
             },
             {
               "time": "15:30",
-              "state": "preferred"
+              "state": "busy"
             },
             {
               "time": "16:00",
-              "state": "preferred"
+              "state": "busy"
             },
             {
               "time": "16:30",
@@ -2705,19 +2705,19 @@
             },
             {
               "time": "15:00",
-              "state": "movable"
+              "state": "available"
             },
             {
               "time": "15:30",
-              "state": "movable"
+              "state": "busy"
             },
             {
               "time": "16:00",
-              "state": "movable"
+              "state": "busy"
             },
             {
               "time": "16:30",
-              "state": "movable"
+              "state": "busy"
             }
           ]
         },
@@ -2925,15 +2925,15 @@
             },
             {
               "time": "15:30",
-              "state": "preferred"
+              "state": "busy"
             },
             {
               "time": "16:00",
-              "state": "preferred"
+              "state": "busy"
             },
             {
               "time": "16:30",
-              "state": "preferred"
+              "state": "busy"
             }
           ]
         },
@@ -2995,11 +2995,11 @@
             },
             {
               "time": "15:30",
-              "state": "preferred"
+              "state": "busy"
             },
             {
               "time": "16:00",
-              "state": "preferred"
+              "state": "busy"
             },
             {
               "time": "16:30",
@@ -3061,19 +3061,19 @@
             },
             {
               "time": "15:00",
-              "state": "movable"
+              "state": "available"
             },
             {
               "time": "15:30",
-              "state": "movable"
+              "state": "busy"
             },
             {
               "time": "16:00",
-              "state": "movable"
+              "state": "busy"
             },
             {
               "time": "16:30",
-              "state": "movable"
+              "state": "busy"
             }
           ]
         },
@@ -3281,15 +3281,15 @@
             },
             {
               "time": "15:30",
-              "state": "preferred"
+              "state": "busy"
             },
             {
               "time": "16:00",
-              "state": "preferred"
+              "state": "busy"
             },
             {
               "time": "16:30",
-              "state": "preferred"
+              "state": "busy"
             }
           ]
         },
@@ -3351,11 +3351,11 @@
             },
             {
               "time": "15:30",
-              "state": "preferred"
+              "state": "busy"
             },
             {
               "time": "16:00",
-              "state": "preferred"
+              "state": "busy"
             },
             {
               "time": "16:30",
@@ -3417,19 +3417,19 @@
             },
             {
               "time": "15:00",
-              "state": "movable"
+              "state": "available"
             },
             {
               "time": "15:30",
-              "state": "movable"
+              "state": "busy"
             },
             {
               "time": "16:00",
-              "state": "movable"
+              "state": "busy"
             },
             {
               "time": "16:30",
-              "state": "movable"
+              "state": "busy"
             }
           ]
         },
@@ -3637,15 +3637,15 @@
             },
             {
               "time": "15:30",
-              "state": "preferred"
+              "state": "busy"
             },
             {
               "time": "16:00",
-              "state": "preferred"
+              "state": "busy"
             },
             {
               "time": "16:30",
-              "state": "preferred"
+              "state": "busy"
             }
           ]
         },
@@ -3707,11 +3707,11 @@
             },
             {
               "time": "15:30",
-              "state": "preferred"
+              "state": "busy"
             },
             {
               "time": "16:00",
-              "state": "preferred"
+              "state": "busy"
             },
             {
               "time": "16:30",
@@ -3773,19 +3773,19 @@
             },
             {
               "time": "15:00",
-              "state": "movable"
+              "state": "available"
             },
             {
               "time": "15:30",
-              "state": "movable"
+              "state": "busy"
             },
             {
               "time": "16:00",
-              "state": "movable"
+              "state": "busy"
             },
             {
               "time": "16:30",
-              "state": "movable"
+              "state": "busy"
             }
           ]
         },
@@ -3993,15 +3993,15 @@
             },
             {
               "time": "15:30",
-              "state": "preferred"
+              "state": "busy"
             },
             {
               "time": "16:00",
-              "state": "preferred"
+              "state": "busy"
             },
             {
               "time": "16:30",
-              "state": "preferred"
+              "state": "busy"
             }
           ]
         },
@@ -4063,11 +4063,11 @@
             },
             {
               "time": "15:30",
-              "state": "preferred"
+              "state": "busy"
             },
             {
               "time": "16:00",
-              "state": "preferred"
+              "state": "busy"
             },
             {
               "time": "16:30",
@@ -4129,19 +4129,19 @@
             },
             {
               "time": "15:00",
-              "state": "movable"
+              "state": "available"
             },
             {
               "time": "15:30",
-              "state": "movable"
+              "state": "busy"
             },
             {
               "time": "16:00",
-              "state": "movable"
+              "state": "busy"
             },
             {
               "time": "16:30",
-              "state": "movable"
+              "state": "busy"
             }
           ]
         },
@@ -4349,15 +4349,15 @@
             },
             {
               "time": "15:30",
-              "state": "preferred"
+              "state": "busy"
             },
             {
               "time": "16:00",
-              "state": "preferred"
+              "state": "busy"
             },
             {
               "time": "16:30",
-              "state": "preferred"
+              "state": "busy"
             }
           ]
         },
@@ -4419,11 +4419,11 @@
             },
             {
               "time": "15:30",
-              "state": "preferred"
+              "state": "busy"
             },
             {
               "time": "16:00",
-              "state": "preferred"
+              "state": "busy"
             },
             {
               "time": "16:30",
@@ -4485,19 +4485,19 @@
             },
             {
               "time": "15:00",
-              "state": "movable"
+              "state": "available"
             },
             {
               "time": "15:30",
-              "state": "movable"
+              "state": "busy"
             },
             {
               "time": "16:00",
-              "state": "movable"
+              "state": "busy"
             },
             {
               "time": "16:30",
-              "state": "movable"
+              "state": "busy"
             }
           ]
         },
@@ -4705,15 +4705,15 @@
             },
             {
               "time": "15:30",
-              "state": "preferred"
+              "state": "busy"
             },
             {
               "time": "16:00",
-              "state": "preferred"
+              "state": "busy"
             },
             {
               "time": "16:30",
-              "state": "preferred"
+              "state": "busy"
             }
           ]
         },
@@ -4775,11 +4775,11 @@
             },
             {
               "time": "15:30",
-              "state": "preferred"
+              "state": "busy"
             },
             {
               "time": "16:00",
-              "state": "preferred"
+              "state": "busy"
             },
             {
               "time": "16:30",
@@ -4841,19 +4841,19 @@
             },
             {
               "time": "15:00",
-              "state": "movable"
+              "state": "available"
             },
             {
               "time": "15:30",
-              "state": "movable"
+              "state": "busy"
             },
             {
               "time": "16:00",
-              "state": "movable"
+              "state": "busy"
             },
             {
               "time": "16:30",
-              "state": "movable"
+              "state": "busy"
             }
           ]
         },
@@ -5061,15 +5061,15 @@
             },
             {
               "time": "15:30",
-              "state": "preferred"
+              "state": "busy"
             },
             {
               "time": "16:00",
-              "state": "preferred"
+              "state": "busy"
             },
             {
               "time": "16:30",
-              "state": "preferred"
+              "state": "busy"
             }
           ]
         },
@@ -5131,11 +5131,11 @@
             },
             {
               "time": "15:30",
-              "state": "preferred"
+              "state": "busy"
             },
             {
               "time": "16:00",
-              "state": "preferred"
+              "state": "busy"
             },
             {
               "time": "16:30",
@@ -5197,19 +5197,19 @@
             },
             {
               "time": "15:00",
-              "state": "movable"
+              "state": "available"
             },
             {
               "time": "15:30",
-              "state": "movable"
+              "state": "busy"
             },
             {
               "time": "16:00",
-              "state": "movable"
+              "state": "busy"
             },
             {
               "time": "16:30",
-              "state": "movable"
+              "state": "busy"
             }
           ]
         },
@@ -5417,15 +5417,15 @@
             },
             {
               "time": "15:30",
-              "state": "preferred"
+              "state": "busy"
             },
             {
               "time": "16:00",
-              "state": "preferred"
+              "state": "busy"
             },
             {
               "time": "16:30",
-              "state": "preferred"
+              "state": "busy"
             }
           ]
         },
@@ -5487,11 +5487,11 @@
             },
             {
               "time": "15:30",
-              "state": "preferred"
+              "state": "busy"
             },
             {
               "time": "16:00",
-              "state": "preferred"
+              "state": "busy"
             },
             {
               "time": "16:30",
@@ -5553,19 +5553,19 @@
             },
             {
               "time": "15:00",
-              "state": "movable"
+              "state": "available"
             },
             {
               "time": "15:30",
-              "state": "movable"
+              "state": "busy"
             },
             {
               "time": "16:00",
-              "state": "movable"
+              "state": "busy"
             },
             {
               "time": "16:30",
-              "state": "movable"
+              "state": "busy"
             }
           ]
         },
