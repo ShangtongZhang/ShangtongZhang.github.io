@@ -73,6 +73,7 @@ permalink: /people/
 * [David Antrobius](https://davidq9199.github.io/), Undergraduate, 2025 - 2026 &rarr; Master at MIT
     - [On the Divergence of Differential Temporal Difference Learning without Local Clocks](https://arxiv.org/abs/2605.06874) (NeurIPS 2026)
 * [Claire Chen](https://clairechen.org/), Undergraduate, 2023 - 2025 &rarr; Undergraduate at Caltech
+    - [Robust Data-Collection Policy Learning for Low-Variance Online Policy Evaluation](https://arxiv.org/abs/2608.24146) (ICLR 2027)  
     - [Efficient Policy Evaluation with Safety Constraint for Reinforcement Learning](https://arxiv.org/abs/2410.05655) (ICLR 2025)
 * Vagul Mahadevan, Undergraduate, 2023 - 2025 &rarr; Software Engineer at Metron
     - [Convergence of Two-Timescale Stochastic Approximation with Markovian Samples and Applications in Reinforcement Learning](https://arxiv.org/abs/2605.31172) (ICML 2026)

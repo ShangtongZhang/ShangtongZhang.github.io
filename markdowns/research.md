@@ -85,6 +85,9 @@ This page lists research topics I am working or worked on with selected publicat
 
 #### Efficient Monte Carlo Evaluation
 
+- [ICLR 2027] [Robust Data-Collection Policy Learning for Low-Variance Online Policy Evaluation](https://arxiv.org/abs/2608.24146).  
+<u>Claire Chen</u>, <u>Shuze Liu</u>, Licheng Luo, Rohan Chandra, Nan Jiang, **Shangtong Zhang**.  
+
 - [ICLR 2025] [Efficient Policy Evaluation with Safety Constraint for Reinforcement Learning](https://arxiv.org/abs/2410.05655).  
 <u>Claire Chen</u><sup>*</sup>, <u>Shuze Liu</u><sup>*</sup>, **Shangtong Zhang**.  
 
