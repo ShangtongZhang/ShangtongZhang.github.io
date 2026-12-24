@@ -45,6 +45,27 @@ That being said, it might be good to factor this whiteboard format into consider
   - Milestone 1 (10 points): Identify a hypothesis you want to test. Articulate why this hypothesis is interesting and what the consequences are if the hypothesis is correct or wrong.
   - Milestone 2 (10 points): Design experiments to test your hypothesis.
   - Milestone 3 (10 points): Execute the experiments and write a report (importantly, it's totally fine to have negative results)
+
+    ### Report submission
+
+    Submit a single PDF containing:
+
+    1. A copy of the latest version of your Milestone 2 (P2) submission, which should include your Milestone 1 (P1) submission. You may revise both as you see fit.
+    2. A description of what you found after executing your experiments or completing your proof.
+    3. A discussion of whether the outcome supports your hypothesis and **why**. There are three possible answers:
+       - **Yes:** Articulate some possible further work.
+       - **No:** Articulate what you learned from the experiments and any surprising results.
+       - **Uncertain:** Articulate what additional information you need to provide a more decisive answer, such as new experiments. You do not need to carry out those additional experiments.
+
+    There is no length requirement or limit, as long as you include all the information above.
+
+    **Additional notes:**
+
+    1. Group submission is enabled in Gradescope, so each team only needs to make one submission.
+    2. All team members will share the same score, and at this point you **cannot change your team**.
+    3. You may entirely rewrite your Milestone 1 and Milestone 2 submissions, including changing your hypothesis, as long as the overall document is consistent. Your scores for Milestones 1 and 2 will not change.
+    4. **No late submission is possible.**
+
   - Milestone 4 (10 points): Presentation (format TBD) 
 - Bonus (5 points): complete the course evaluation survey at the end of the semester.
 
