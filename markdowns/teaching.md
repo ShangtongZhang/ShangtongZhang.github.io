@@ -4,6 +4,7 @@ title: Teaching
 permalink: /teaching/
 ---
 
+CS6771: [Reinforcement Learning](/teaching/cs6771_spring_27/index) (Spring 2027)  
 CS4771: [Reinforcement Learning](/teaching/cs4771_fall_26/index) (Fall 2026)  
 CS6771: [Reinforcement Learning](/teaching/cs6771_spring_26/index) (Spring 2026)  
 CS4771: [Reinforcement Learning](/teaching/cs4771_fall_25/index) (Fall 2025)  
