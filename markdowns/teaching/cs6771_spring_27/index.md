@@ -44,13 +44,12 @@ That being said, it might be good to factor this whiteboard format into consider
 - Project (40 points): You can solo the project or have a team of no more than 2 people. If you have a team, all the team member will receive exactly the same points for the project.
   - Milestone 1 (10 points): Identify a hypothesis you want to test. Articulate why this hypothesis is interesting and what the consequences are if the hypothesis is correct or wrong.
   - Milestone 2 (10 points): Design experiments to test your hypothesis.
-  - Milestone 3 (10 points): Execute the experiments and write a report (importantly, it's totally fine to have negative results)
-
-    ### Report submission
+  - 
+    ###### Milestone 3 (10 points): Execute the experiments and write a report (importantly, it's totally fine to have negative results) 
 
     Submit a single PDF containing:
 
-    1. A copy of the latest version of your Milestone 2 (P2) submission, which should include your Milestone 1 (P1) submission. You may revise both as you see fit.
+    1. A copy of the latest version of your Milestone 2 submission, which should include your Milestone 1 submission. You may revise both as you see fit.
     2. A description of what you found after executing your experiments or completing your proof.
     3. A discussion of whether the outcome supports your hypothesis and **why**. There are three possible answers:
        - **Yes:** Articulate some possible further work.
