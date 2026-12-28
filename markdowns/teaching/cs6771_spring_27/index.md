@@ -54,7 +54,7 @@ That being said, it might be good to factor this whiteboard format into consider
 
     I expect a one-page PDF, excluding references, but you may make it longer if necessary.
 
-    **Additional notes:**
+    Additional notes:
 
     1. This milestone does not commit you to a particular hypothesis. You may change your hypothesis in later milestones, but you must then provide this document again for the new hypothesis. Your score for Milestone 1 will not change. 
     2. The sole focus of the project is hypothesis testing. Negative results are totally fine; you do not need to obtain better results than existing work.
@@ -70,7 +70,7 @@ That being said, it might be good to factor this whiteboard format into consider
 
     There is no length requirement or limit, as long as you include all the information above.
 
-    **Additional notes:**
+    Additional notes:
 
     1. This milestone does not commit you to a particular hypothesis or experiment design. You may still change either in later milestones.
 
@@ -87,7 +87,7 @@ That being said, it might be good to factor this whiteboard format into consider
 
     There is no length requirement or limit, as long as you include all the information above.
 
-    **Additional notes:**
+    Additional notes:
 
     1. You may entirely rewrite your Milestone 1 and Milestone 2 submissions, including changing your hypothesis, as long as the overall document is consistent. Your scores for Milestones 1 and 2 will not change.
 
