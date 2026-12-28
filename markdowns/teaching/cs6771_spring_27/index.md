@@ -95,7 +95,7 @@ That being said, it might be good to factor this whiteboard format into consider
     This will be an in-person presentation **without notes**. In other words, you will need to email me the **PDF** of your slides and I will play them in my laptop during your presentation. You will not be able to see any presenter's notes. The length of the presentation will be determined later on based on the enrollments.
 - Bonus (5 points): complete the course evaluation survey at the end of the semester.
 
-I will use [Graduate (GRA)](https://virginia.service-now.com/its?id=itsweb_kb_article&sys_id=1153c16fdba41f444f32fb671d961934) to convert points to letter grades.
+I will use [Graduate (GRA)](https://virginia.service-now.com/its?id=itsweb_kb_article&sys_id=1153c16fdba41f444f32fb671d961934) to convert points to letter grades. Obtaining 100 or 100+ will **NOT** grant A+ automatically. An additional requirement for A+ is extensive engagement with me during in-person lectures.
   
 ## Policies
 
